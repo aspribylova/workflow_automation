@@ -1,0 +1,12 @@
+syntax = "proto3";
+package auth;
+option go_package = "github.com/aspribylova/workflow_automation/gen/go/auth;authv1";
+
+service AuthService {
+    rpc Register(RegisterRequest) returns (RegisterResponse);
+    rpc Login(LoginRequest) returns (LoginResponse);
+    rpc RefreshToken(RefreshTokenRequest) returns (RefreshTokenResponse);
+    rpc ValidateToken(ValidateTokenRequest) returns (ValidateTokenResponse);
+    rpc Logout(LogoutRequest) returns (LogoutResponse);
+}
+
